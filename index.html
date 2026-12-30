@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#f4f6fb">
+<meta name="description" content="СтройОС · РемСмета PRO v26.02.03 — автономная инженерно-сметная платформа для ремонта: 84 реальных экрана, видеодемонстрация, руководство и бесплатный корпоративный PILOT 2027.">
+<title>СтройОС · РемСмета PRO — PILOT 2027</title>
+<link rel="icon" href="favicon.ico" sizes="any">
+<link rel="icon" type="image/svg+xml" href="assets/brand/favicon.svg">
+<link rel="apple-touch-icon" href="assets/brand/apple-touch-icon.png">
+<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="glass.css">
+<link rel="stylesheet" href="release.css">
+<link rel="stylesheet" href="pilot.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<header class="header">
+ <div class="shell head-inner">
+  <a class="brand" href="#overview" aria-label="СтройОС РемСмета PRO — обзор"><img class="brand-mark approved-mark" src="assets/brand/favicon.svg" alt="" width="38" height="38"><span>РемСмета <b>PRO</b><small>СТРОЙОС</small></span></a>
+  <nav class="tabs desk-tabs" aria-label="Разделы сайта"><a data-route="overview" href="#overview">Главная</a><a data-section="workflow-showcase" href="#overview/workflow-showcase">Возможности</a><a data-section="video" href="#overview/video">Видео</a><a data-section="screens" href="#overview/screens">Галерея</a><a data-route="guide" href="#guide">Руководство</a><a data-route="legend" href="#legend">Справочник</a><a data-section="pilot" href="#overview/pilot">Пилот</a></nav>
+  <span class="version"><span>v26.02.03</span> <small title="Корпоративный пилот 2027">PILOT</small></span>
+  <div class="top-contact" aria-label="Контакты"><a href="#overview/pilot">Бесплатный PILOT 2027</a><a href="mailto:remsmeta.pro@gmail.com">remsmeta.pro@gmail.com</a><a href="https://t.me/+sGIWikdzXUo3M2Qy" target="_blank" rel="noopener noreferrer">Telegram</a><a href="#overview/contacts">Контакты</a></div>
+ </div>
+</header>
+<main id="main">
+<section class="page" id="overview">
+  <section class="launch">
+    <div class="shell launch-copy">
+      <div class="launch-product approved-logo"><img src="assets/brand/logo.svg" alt="СтройОС · РемСмета PRO" width="680" height="180"></div>
+      <h1>Ремонт.<br class="mobile-break"> <em>Под контролем.</em></h1>
+      <p>От ручного замера до готовой сметы и управления ремонтом. Автономный инструмент для прорабов, сметчиков и строительных компаний.</p>
+      <div class="hero-actions"><button class="button primary" id="see-work" type="button">Посмотреть возможности</button><a class="button secondary" href="#overview/pilot">Участвовать в пилоте</a></div><p class="launch-status"><span>PILOT 2027 · v26.02.03</span> · бесплатное корпоративное тестирование, 30 дней. Программа передаётся по согласованию.</p>
+    </div>
+    <div class="shell scene-shell release-showcase" id="screens">
+      <div class="hero-scene release-scene">
+        <div class="scene-image" aria-hidden="true"></div>
+        <div class="glass-halo"></div>
+        <div class="release-gallery">
+          <div class="gallery-head"><div><h2>Так выглядит РемСмета PRO</h2><p>84 актуальных реальных скриншота. Выберите раздел, устройство и тему.</p></div><button class="button secondary gallery-enlarge" id="screen-enlarge" type="button">Увеличить экран</button></div>
+          <div class="gallery-controls" aria-label="Настройки просмотра экрана">
+            <label class="gallery-section-label">Раздел
+              <select id="screen-module" aria-label="Раздел программы">
+                <option value="estimate-active">Активная смета</option>
+                <option value="content-estimate">Каталог работ</option>
+                <option value="content-objects">Объекты и CRM</option>
+                <option value="content-measure">Ручные замеры</option>
+                <option value="content-engineering">Замеры электрики</option>
+                <option value="shield-constructor">Конструктор электрощита</option>
+                <option value="collector-water">Замеры сантехники</option>
+                <option value="hydro-constructor">Коллекторный узел</option>
+                <option value="content-supply">Снабжение</option>
+                <option value="content-finance">Финансы и касса</option>
+                <option value="content-proposal">КП и PDF</option>
+                <option value="content-gost">Документы ГОСТ</option>
+                <option value="content-control">Объект и контроль</option>
+                <option value="content-settings">Настройки</option>
+              </select>
+            </label>
+            <div class="gallery-control"><span>Устройство</span><div class="gallery-segment" role="group" aria-label="Размер экрана"><button data-device="DESKTOP-1920x1080" type="button" aria-pressed="true">ПК</button><button data-device="TABLET-768x1024" type="button" aria-pressed="false">Планшет</button><button data-device="MOBILE-390x844" type="button" aria-pressed="false">Телефон</button></div></div>
+            <div class="gallery-control"><span>Тема</span><div class="gallery-segment" role="group" aria-label="Тема программы"><button data-theme="DARK" type="button" aria-pressed="true">Тёмная</button><button data-theme="LIGHT" type="button" aria-pressed="false">Светлая</button></div></div>
+          </div>
+          <div class="screen-stage" id="screen-stage">
+            <button type="button" class="screen-open" id="screen-open" aria-label="Увеличить выбранный скриншот"><img id="screen-image" src="assets/release/DESKTOP-1920x1080/DARK/estimate-active.png" alt="Реальный экран активной сметы на компьютере в тёмной теме" width="1920" height="1080" fetchpriority="high"></button>
+          </div>
+          <div class="screen-caption" aria-live="polite"><div><h3 id="screen-title">Активная смета · ПК · тёмная тема</h3><p id="screen-detail">Включённые работы, фактические объёмы, цены и сводка демонстрационного проекта.</p></div><span id="screen-dimensions">1920 × 1080</span></div>
+        </div>
+      </div>
+      <p class="gallery-note">84 PNG с текущей пилотной сборки BRAND INTEGRATION 1.0, снятые в Chromium. Все данные вымышлены; цены не являются рыночными расценками. Мобильное отображение проверено в браузерных размерах, не на физических устройствах.</p>
+    </div>
+  </section>
+<section class="shell section pilot-preview" aria-labelledby="preview-title"><div class="split-heading"><h2 id="preview-title">Интерфейс в деталях.</h2><p>Четыре кадра из реальной пилотной сборки. Выберите кадр, чтобы открыть его в полной галерее.</p></div><div class="highlight-grid"><button type="button" class="highlight-card" data-preview-module="estimate-active" data-preview-device="DESKTOP-1920x1080" data-preview-theme="LIGHT"><img src="assets/release/DESKTOP-1920x1080/LIGHT/estimate-active.png" alt="Смета на ПК · реальный интерфейс" loading="lazy"><span>Смета на ПК</span></button><button type="button" class="highlight-card" data-preview-module="shield-constructor" data-preview-device="DESKTOP-1920x1080" data-preview-theme="DARK"><img src="assets/release/DESKTOP-1920x1080/DARK/shield-constructor.png" alt="Электрощит · реальный интерфейс" loading="lazy"><span>Электрощит</span></button><button type="button" class="highlight-card" data-preview-module="content-supply" data-preview-device="TABLET-768x1024" data-preview-theme="LIGHT"><img src="assets/release/TABLET-768x1024/LIGHT/content-supply.png" alt="Снабжение на планшете · реальный интерфейс" loading="lazy"><span>Снабжение на планшете</span></button><button type="button" class="highlight-card" data-preview-module="content-proposal" data-preview-device="MOBILE-390x844" data-preview-theme="DARK"><img src="assets/release/MOBILE-390x844/DARK/content-proposal.png" alt="КП на телефоне · реальный интерфейс" loading="lazy"><span>КП на телефоне</span></button></div></section>
+  <div class="shell fact-line" aria-label="Основные характеристики"><div><strong>369</strong><span>позиций работ</span></div><div><strong>143</strong><span>позиции материалов</span></div><div><strong>7</strong><span>этапов сметы</span></div><div><strong>Офлайн</strong><span>локальная работа</span></div></div>
+<section class="shell section pilot-video" id="video" aria-labelledby="video-title">
+ <div class="split-heading"><h2 id="video-title">РемСмета в работе.<br><em>От объекта до PDF.</em></h2><p>Реальный рабочий процесс на вымышленном объекте: пять помещений, смета, электрика и сантехника, материалы, CRM, касса и коммерческое предложение. 4:14 · Full HD · без звука.</p></div>
+ <div class="video-card" id="video-content"><video id="pilot-video" controls playsinline preload="none" poster="assets/release/DESKTOP-1920x1080/LIGHT/estimate-active.png" aria-label="Реальная демонстрация СтройОС PILOT 2027"><source src="https://github.com/DDAmourR/stroyos-site/releases/download/pilot-demo-2027/StroyOS_RemSmeta_PRO_v26.02.03_PILOT_DEMO.mp4" type="video/mp4">Ваш браузер не поддерживает встроенное видео.</video><p class="video-caption">Демонстрационные данные. Цены не являются коммерческим предложением или актуальным рыночным прайсом. <a id="video-original" href="https://github.com/DDAmourR/stroyos-site/releases/download/pilot-demo-2027/StroyOS_RemSmeta_PRO_v26.02.03_PILOT_DEMO.mp4" target="_blank" rel="noopener noreferrer">Открыть MP4</a></p><p id="video-error" class="video-error" hidden>Не удалось загрузить видео. Попробуйте открыть MP4 по ссылке выше.</p></div>
+</section>
+
+  <section class="shell section" id="workflow-showcase">
+    <div class="split-heading"><h2>Профессиональный инструмент.<br><em>Простой процесс.</em></h2><p>Для специалиста на объекте и руководителя в офисе — замеры, расчёты и документы в одной локальной рабочей среде.</p></div>
+    <div class="role-scene">
+      <figure class="role-photo"><img src="assets/hero-renovation.webp" alt="Иллюстрация работы специалиста на объекте ремонта" width="1536" height="1024" loading="lazy"><figcaption>Замер на объекте · иллюстрация</figcaption></figure>
+      <div class="role-stack">
+        <a class="role-card" href="#guide/estimate"><span class="role-index">Сметчику</span><h3>Считать, а не переписывать.</h3><p>Каталог работ, объёмы, цены и индивидуальные коэффициенты в одном расчёте.</p></a>
+        <a class="role-card" href="#guide/finance"><span class="role-index">Прорабу</span><h3>Видеть ход ремонта.</h3><p>Ведомость материалов, закупки, фотофиксация, контроль и фактические расходы.</p></a>
+        <a class="role-card" href="#guide/objects"><span class="role-index">Руководителю</span><h3>Сохранять историю проекта.</h3><p>Объекты и CRM, сметы, документы, касса и резервные копии.</p></a>
+      </div>
+    </div>
+  </section>
+  <section class="workflow-strip"><div class="shell">
+    <div class="strip-heading"><h2>Весь рабочий процесс.</h2><p>От первого визита до сопровождения ремонта.</p></div>
+    <div class="stage-list release-workflow">
+      <a href="#guide/objects"><span class="stage-icon" aria-hidden="true">▣</span><div><h3>Объект</h3><p>Клиент и помещения</p></div></a>
+      <a href="#guide/measure"><span class="stage-icon" aria-hidden="true">⌂</span><div><h3>Замеры</h3><p>Ручной ввод размеров</p></div></a>
+      <a href="#guide/estimate"><span class="stage-icon" aria-hidden="true">▤</span><div><h3>Смета</h3><p>Работы, объёмы и цены</p></div></a>
+      <a href="#guide/output"><span class="stage-icon" aria-hidden="true">▱</span><div><h3>КП и PDF</h3><p>Сводка и печатная форма</p></div></a>
+      <a href="#guide/supply"><span class="stage-icon" aria-hidden="true">▧</span><div><h3>Снабжение</h3><p>Потребность и закупки</p></div></a>
+      <a href="#guide/finance"><span class="stage-icon" aria-hidden="true">₽</span><div><h3>Финансы</h3><p>Приход, расход и касса</p></div></a>
+      <a href="#guide/documents"><span class="stage-icon" aria-hidden="true">▥</span><div><h3>Документы</h3><p>Акты и допсоглашения</p></div></a>
+      <a href="#guide/backup"><span class="stage-icon" aria-hidden="true">⇄</span><div><h3>Сохранение</h3><p>Обмен и резервные копии</p></div></a>
+    </div>
+  </div></section>
+  <section class="shell section device-section">
+    <div class="device-copy"><h2>В офисе и на объекте.<br><em>Одна логика работы.</em></h2><p>Основная платформа пилота — ПК и ноутбуки с Google Chrome. На широком экране разделы расположены сбоку, на телефоне — в нижней панели и меню «Ещё». Планшеты и смартфоны допускаются к экспериментальному тестированию без заявления полной совместимости.</p>
+      <div class="device-nav" aria-label="Разделы нижней панели программы"><span>Объекты</span><span>Замеры</span><span>Смета</span><span>Щит и вода</span><span>Ещё</span></div>
+      <p>Основные расчёты и локальная база не требуют постоянного подключения к интернету. Сохраняйте копии и переносите объекты в формате .remsmeta. Автоматической синхронизации между браузерами нет. Камера, голос, системная печать и файловые диалоги зависят от устройства и требуют отдельной проверки.</p>
+      <a class="inline-link" href="#guide/backup">Как сохранить данные и перенести объект</a>
+    </div>
+    <div class="device-visual"><figure><img src="assets/release/MOBILE-390x844/DARK/estimate-active.png" alt="Нижняя мобильная панель пилотной сборки с активной вкладкой Смета" width="390" height="844" loading="lazy"><figcaption>Смета</figcaption></figure><figure><img src="assets/release/MOBILE-390x844/LIGHT/shield-constructor.png" alt="Мобильный конструктор электрощита пилотной сборки в светлой теме" width="390" height="844" loading="lazy"><figcaption>Щит и вода</figcaption></figure></div>
+  </section>
+  <section class="shell section modules-section"><div class="split-heading"><h2>Рабочие модули.<br><em>В одном продукте.</em></h2><p>Отдельные разделы для расчётов, инженерных измерений, снабжения и управления объектом. Откройте инструкцию к любому модулю.</p></div><div class="module-grid" id="modules"></div></section>
+  <section class="demo-section"><div class="shell demo-grid"><div class="demo-copy"><h2>Каждая цифра<br><em>объяснима.</em></h2><p>Проверьте принцип простого расчёта одной позиции: задайте учебный объём, условную расценку и коэффициент. Это иллюстрация, не действующий прайс и не полный инженерный расчёт.</p><div class="formula">Объём × расценка × КФ позиции</div><a href="#guide/estimate" class="inline-link">Как составить полную смету</a></div><div class="demo-card"><div class="demo-head"><div><span class="caption">Учебный расчёт позиции</span><h3>Штукатурка стен</h3></div><span class="demo-tag">м²</span></div><div class="demo-controls"><label>Объём, м²<input id="demo-qty" type="number" min="0" max="99999" step="0.5" value="64"></label><label>Условная цена, ₽/м²<input id="demo-price" type="number" min="0" max="9999999" step="50" value="550"></label><label>КФ позиции<input id="demo-coeff" type="number" min="0.5" max="10" step=".05" value="1"></label></div><div class="demo-total"><div>Итого по позиции<small>Без других коэффициентов и затрат</small></div><strong id="demo-result" aria-live="polite">35 200 ₽</strong></div><button class="button outline" type="button" id="demo-reset">Сбросить пример</button><p class="form-error" id="demo-error" aria-live="polite"></p></div></div></section>
+  <section class="shell section acceptance-section" id="acceptance">
+    <div class="split-heading"><h2>Проверено в технической приёмке.<br><em>Открыто для пилота.</em></h2><p>v26.02.03 · BRAND INTEGRATION 1.0. Актуальная HTML-версия прошла автоматизированные проверки, а нативные сборки — отдельную проверку в тестовых средах. Это пилотная программа, не заявление полной эксплуатационной совместимости.</p></div>
+    <div class="acceptance-grid">
+      <article class="acceptance-card"><span class="qa-status passed">HTML · PASS</span><h3>Браузерная матрица</h3><strong>1203/1203</strong><p>Наблюдения на Chromium, Firefox и WebKit, семь размеров экрана и обе темы. Это число наблюдений, а не уникальных функций.</p></article>
+      <article class="acceptance-card"><span class="qa-status passed">Лицензирование · PASS</span><h3>Автономная активация PRO</h3><strong>13/13</strong><p>Подтверждена штатная активация, сохранение после перезапуска, демо-ограничение и отклонение неверной подписи.</p></article>
+      <article class="acceptance-card"><span class="qa-status passed">Регрессия · PASS</span><h3>Повторные проверки HTML</h3><strong>43/43</strong><p>Основная регрессия, сохранение каталога и сопоставление расчётов с предыдущей редакцией. Проверка проводилась на синтетических данных.</p></article>
+    </div>
+    <div class="acceptance-note"><b>Границы пилотной приёмки</b><p>Пилот не объявляется STABLE. Физические устройства, ряд нативных сценариев и системный DPI Windows 125–200% не проверены. Известные ограничения интерфейса учитываются при тестировании. Инженерные расчёты и применимость шаблонов проверяет профильный специалист. Сайт не распространяет рабочий HTML, установщики или лицензии.</p></div>
+  </section>
+<section class="shell section pilot-section" id="pilot" aria-labelledby="pilot-title">
+ <div class="pilot-panel">
+  <span class="qa-status passed">PILOT 2027 · 30 дней бесплатно</span>
+  <h2 id="pilot-title">Присоединяйтесь к PILOT 2027</h2>
+  <p class="pilot-intro">СтройОС · РемСмета PRO приглашает ремонтно-строительные компании принять участие в бесплатном корпоративном тестировании автономной инженерно-сметной платформы.</p>
+  <div class="pilot-grid"><div class="pilot-card"><h3>Условия участия</h3><ul><li>30 дней бесплатного тестирования.</li><li>Один лицензионный ключ на организацию.</li><li>Руководитель самостоятельно определяет участников тестирования.</li><li>Отсутствие обязательств по покупке.</li><li>Работа без обязательного подключения к интернету.</li><li>Сбор обратной связи и замечаний.</li><li>Передача программы после согласования участия.</li></ul></div>
+  <div class="pilot-card"><h3>Поддерживаемые платформы</h3><p>Основная платформа — персональные компьютеры и ноутбуки. Рекомендуемый браузер — Google Chrome.</p><p>Планшеты и смартфоны допускаются к экспериментальному тестированию без заявления полной совместимости.</p><p>На начальном этапе используйте демонстрационные объекты, проверяйте результаты расчётов и регулярно создавайте резервные копии.</p></div></div>
+  <div class="pilot-actions"><a class="button primary" href="mailto:remsmeta.pro@gmail.com?subject=%D0%97%D0%B0%D1%8F%D0%B2%D0%BA%D0%B0%20%D0%BD%D0%B0%20%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%B8%D0%B5%20%D0%B2%20%D0%A1%D1%82%D1%80%D0%BE%D0%B9%D0%9E%D0%A1%20PILOT%202027&amp;body=%D0%97%D0%B4%D1%80%D0%B0%D0%B2%D1%81%D1%82%D0%B2%D1%83%D0%B9%D1%82%D0%B5%21%0D%0A%0D%0A%D0%9D%D0%B0%D1%88%D0%B0%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D1%8F%20%D0%B7%D0%B0%D0%B8%D0%BD%D1%82%D0%B5%D1%80%D0%B5%D1%81%D0%BE%D0%B2%D0%B0%D0%BD%D0%B0%20%D0%B2%20%D1%83%D1%87%D0%B0%D1%81%D1%82%D0%B8%D0%B8%20%D0%B2%20%D0%BF%D0%B8%D0%BB%D0%BE%D1%82%D0%BD%D0%BE%D0%B9%20%D0%BF%D1%80%D0%BE%D0%B3%D1%80%D0%B0%D0%BC%D0%BC%D0%B5%20%D0%A1%D1%82%D1%80%D0%BE%D0%B9%D0%9E%D0%A1%20%C2%B7%20%D0%A0%D0%B5%D0%BC%D0%A1%D0%BC%D0%B5%D1%82%D0%B0%20PRO.%0D%0A%0D%0A%D0%9D%D0%B0%D0%B7%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8%3A%0D%0A%0D%0A%D0%9F%D1%80%D0%B5%D0%B4%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%20%D0%BA%D0%BE%D0%BC%D0%BF%D0%B0%D0%BD%D0%B8%D0%B8%3A%0D%0A%0D%0A%D0%9A%D0%BE%D0%BD%D1%82%D0%B0%D0%BA%D1%82%D0%BD%D1%8B%D0%B5%20%D0%B4%D0%B0%D0%BD%D0%BD%D1%8B%D0%B5%3A%0D%0A%0D%0A%D0%9F%D1%80%D0%BE%D1%81%D0%B8%D0%BC%20%D0%BF%D1%80%D0%B5%D0%B4%D0%BE%D1%81%D1%82%D0%B0%D0%B2%D0%B8%D1%82%D1%8C%20%D0%B4%D0%BE%D0%BF%D0%BE%D0%BB%D0%BD%D0%B8%D1%82%D0%B5%D0%BB%D1%8C%D0%BD%D1%83%D1%8E%20%D0%B8%D0%BD%D1%84%D0%BE%D1%80%D0%BC%D0%B0%D1%86%D0%B8%D1%8E%20%D0%BE%D0%B1%20%D1%83%D1%81%D0%BB%D0%BE%D0%B2%D0%B8%D1%8F%D1%85%20%D1%82%D0%B5%D1%81%D1%82%D0%B8%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F." id="pilot-apply">Принять участие в пилоте</a><a class="button secondary" href="https://t.me/+sGIWikdzXUo3M2Qy" target="_blank" rel="noopener noreferrer">Следить за развитием проекта</a></div>
+  <p class="pilot-contact">Для связи: <a href="mailto:remsmeta.pro@gmail.com">remsmeta.pro@gmail.com</a> · сайт предназначен для ознакомления; программа и лицензия предоставляются адресно после согласования.</p>
+ </div>
+</section>
+  <section class="shell section docs-entry"><div class="split-heading"><h2>Знакомство<br><em>с РемСметой.</em></h2><p>Пошаговое руководство и справочник элементов управления актуального интерфейса.</p></div><div class="docs-entry-grid"><a href="#guide"><span class="entry-icon" aria-hidden="true">▤</span><span class="entry-number">14 тем</span><h3>Руководство пользователя</h3><p>Первый запуск, объект, замеры, смета, печать, финансы и обмен.</p><span class="entry-action">Открыть руководство</span></a><a href="#legend"><span class="entry-icon" aria-hidden="true">⌕</span><span class="entry-number">Поиск по разделам</span><h3>Справочник интерфейса</h3><p>Назначение кнопок, переключателей, символов и действий в контексте.</p><span class="entry-action">Найти кнопку</span></a></div></section>
+</section>
+<section class="page inner-page" id="guide" hidden>
+ <div class="shell page-intro"><h1>Руководство пользователя</h1><p>От первого запуска до сдачи объекта. Выберите тему или пройдите полный маршрут.</p></div>
+ <div class="shell doc-layout"><aside class="doc-sidebar"><div class="side-label">Содержание</div><nav id="guide-nav" aria-label="Темы руководства"></nav><div class="side-progress"><div><b>Ваш прогресс</b><span id="progress-value">0/0</span></div><progress id="progress" value="0" max="1"></progress><button id="reset-progress" class="small-link" type="button">Сбросить отметки</button></div></aside>
+ <article class="doc-content" id="guide-content"></article></div>
+</section>
+<section class="page inner-page" id="legend" hidden>
+ <div class="shell page-intro"><h1>Справочник кнопок</h1><p>Найдите кнопку по названию, символу, разделу или назначению. Одинаковые значки описаны отдельно в разных контекстах.</p></div>
+ <div class="shell legend-layout">
+  <aside class="doc-sidebar legend-sidebar"><div class="side-label">Разделы</div><nav id="category-nav" aria-label="Категории кнопок"></nav></aside>
+  <div class="legend-main"><div class="filters"><label class="search-wrap"><span aria-hidden="true">⌕</span><input id="legend-search" type="search" placeholder="Поиск: КФ, звезда, восстановить, PDF…" aria-label="Поиск по кнопкам"><button id="clear-search" type="button" title="Очистить поиск" aria-label="Очистить поиск">×</button></label><div class="filter-row"><label class="category-select-label"><select id="category-select" aria-label="Раздел справочника"></select></label><label class="risk-check"><input id="risk-only" type="checkbox"> Только опасные действия</label><button id="legend-reset" class="small-link" type="button">Сбросить</button></div></div>
+  <div class="info-note">Справочник по актуальному HTML v26.02.03 BRAND INTEGRATION 1.0. Некоторые кнопки появляются только при соответствующем режиме, лицензии или состоянии объекта. Мобильная навигация описана по актуальной нижней панели.</div>
+  <div class="legend-meta"><span id="result-count" aria-live="polite"></span><button class="small-link" id="print-legend" type="button">Печать справочника</button></div>
+  <div id="legend-results" class="legend-results"></div><button id="show-more" class="button outline show-more" type="button" hidden>Показать ещё</button>
+ </div></div>
+</section>
+</main>
+<footer class="footer" id="contacts"><div class="shell footer-inner"><div><b>РемСмета PRO <span class="footer-divider">/</span> СтройОС</b><p>Презентация и руководство актуализированы по пилотной редакции v26.02.03 BRAND INTEGRATION 1.0 и результатам технической приёмки.</p></div><div class="footer-contact"><b>Официальные контакты</b><a href="mailto:remsmeta.pro@gmail.com">remsmeta.pro@gmail.com</a><a href="https://t.me/+sGIWikdzXUo3M2Qy" target="_blank" rel="noopener noreferrer">Telegram-канал</a><a href="https://ddamourr.github.io/stroyos-site/">ddamourr.github.io/stroyos-site/</a><a href="#overview/pilot">Принять участие в PILOT 2027</a></div><div class="footer-note">PILOT 2027 · официальная публикация STABLE не заявляется. Инженерные расчёты требуют проверки профильным специалистом. Шаблоны документов проверяются пользователем.</div></div></footer>
+<nav class="mobile-tabs" aria-label="Навигация по сайту"><a data-route="overview" href="#overview"><span>▦</span>Обзор</a><a data-route="guide" href="#guide"><span>▤</span>Инструкция</a><a data-route="legend" href="#legend"><span>⌕</span>Кнопки</a><a data-section="pilot" href="#overview/pilot"><span>◉</span>Пилот</a></nav>
+<dialog id="screen-dialog" class="screen-dialog"><div class="dialog-panel"><div class="dialog-head"><b id="dialog-title">Экран программы</b><div class="dialog-actions"><button type="button" id="dialog-zoom" class="button secondary" aria-pressed="false">Увеличить</button><button type="button" id="dialog-fullscreen" class="button secondary">На весь экран</button><button type="button" id="dialog-close" class="button secondary" autofocus>Закрыть</button></div></div><div class="dialog-view"><img id="dialog-image" alt=""></div><div class="dialog-foot"><span>Реальный скриншот · тестовые данные</span><a id="dialog-original" href="assets/release/DESKTOP-1920x1080/DARK/estimate-active.png" target="_blank" rel="noopener">Открыть оригинал</a></div></div></dialog>
+</body></html>

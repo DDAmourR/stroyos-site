@@ -1,0 +1,46 @@
+/* Approved brand and PILOT additions, retaining the published Quartz/glass system. */
+.brand-mark.approved-mark{display:block;object-fit:contain;flex:none;padding:0;background:#14171b;border:0;border-radius:10px;box-shadow:none}
+.launch-product.approved-logo{padding:0;background:transparent;border:0;border-radius:14px;box-shadow:0 6px 22px #3b52710f}
+.approved-logo img{display:block;width:208px;height:auto;max-width:100%;border-radius:12px}
+.head-inner{grid-template-columns:auto minmax(0,1fr) auto;column-gap:12px;row-gap:6px;min-height:0}
+.desk-tabs{justify-self:center;gap:3px;white-space:nowrap;max-width:100%;overflow:auto}
+.desk-tabs a{padding:7px 10px;font-size:13px}
+.top-contact{grid-column:1/-1;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:6px 18px;font-size:13px;line-height:1.4;color:#495c72}
+.top-contact a{white-space:nowrap;padding:2px 0}
+.top-contact a:first-child{color:#963d19;font-weight:700}
+.top-contact a:hover,.top-contact a:focus-visible{text-decoration:underline}
+#screens,#video,#pilot,#workflow-showcase,#contacts{scroll-margin-top:135px}
+.pilot-preview{padding-top:32px;padding-bottom:22px}
+.highlight-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}
+.highlight-card{min-width:0;display:grid;grid-template-rows:180px auto;align-content:stretch;gap:10px;padding:13px;border:1px solid #fff;background:#f7fbff;border-radius:21px;box-shadow:var(--glass-shadow);color:#20374c;text-align:left;cursor:pointer}
+.highlight-card img{height:100%;width:100%;object-fit:contain;border-radius:12px;background:#dce7f1}
+.highlight-card span{font-size:15px;font-weight:700;padding:3px}
+.highlight-card:hover{box-shadow:0 15px 28px #2c4e6d26}
+.video-card{padding:16px;border:1px solid #fff;border-radius:26px;background:#ffffffc4;box-shadow:var(--glass-shadow)}
+.video-card video{display:block;width:100%;aspect-ratio:16/9;background:#14171b;border-radius:16px}
+.video-caption{color:#54677a;font-size:14px;line-height:1.5;margin:12px 4px 2px}
+.video-caption a,.pilot-contact a{color:#963d19;text-decoration:underline;font-weight:700}
+.video-error{color:#863c22;margin:10px 4px}
+.pilot-panel{padding:clamp(20px,4vw,48px);background:linear-gradient(145deg,#fff,#edf3fa);border:1px solid #fff;border-radius:32px;box-shadow:var(--glass-shadow)}
+.pilot-panel h2{color:#21374e;font-size:clamp(2rem,4vw,3.8rem);line-height:1.12;margin:0 0 16px}
+.pilot-intro{font-size:18px;line-height:1.6;color:#425870;max-width:900px}
+.pilot-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin:26px 0}
+.pilot-card{padding:22px;background:#fff;border:1px solid #fff;border-radius:22px;color:#425870;line-height:1.6;font-size:16px}
+.pilot-card h3{margin:0 0 10px;font-size:20px;color:#20374c}
+.pilot-card ul{margin:0;padding-left:22px}
+.pilot-card li+li{margin-top:5px}
+.pilot-card p+p{margin-top:12px}
+.pilot-actions{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.pilot-contact{color:#526477;font-size:15px;line-height:1.6;margin-top:18px}
+.footer-inner{grid-template-columns:1fr .8fr .9fr;align-items:start;gap:22px}
+.footer-contact{display:flex;flex-direction:column;gap:8px;min-width:0;color:white}
+.footer-contact a{color:#e2ebf5;text-decoration:underline;overflow-wrap:anywhere}
+.dialog-actions{display:flex;flex-wrap:wrap;gap:7px;justify-content:flex-end}
+.dialog-view.zoomed{display:block;overflow:auto;max-height:calc(94dvh - 130px)}
+.dialog-view.zoomed img{max-width:none;max-height:none;width:var(--zoom-width);height:auto}
+.dialog-panel:fullscreen{width:100vw;height:100dvh;padding:14px;background:#f6f9fd;color:var(--ink);box-sizing:border-box;overflow:auto}
+.dialog-panel:fullscreen .dialog-view img{max-height:calc(100dvh - 130px)}
+.dialog-panel:fullscreen .dialog-view.zoomed img{max-height:none}
+@media(min-width:851px) and (max-width:1050px){.brand small{font-size:8px}.brand{font-size:16px}.desk-tabs a{font-size:12px;padding:7px 7px}.head-inner{gap:7px}.top-contact{gap:6px 12px}}
+@media(max-width:850px){.head-inner{grid-template-columns:1fr auto;row-gap:6px}.top-contact{gap:3px 12px;font-size:12px}.highlight-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.pilot-grid,.footer-inner{grid-template-columns:1fr}.approved-logo img{width:188px}}
+@media(max-width:540px){#screens,#video,#pilot,#workflow-showcase,#contacts{scroll-margin-top:125px}.top-contact{gap:4px 10px;font-size:11px}.top-contact a{padding:1px 0}.highlight-grid{gap:9px}.highlight-card{padding:8px;grid-template-rows:124px auto;border-radius:15px;gap:5px}.highlight-card span{font-size:13px}.video-card{padding:8px;border-radius:19px}.video-card video{border-radius:12px}.pilot-panel{padding:19px;border-radius:23px}.pilot-grid{margin:18px 0;gap:10px}.pilot-card{padding:16px}.pilot-intro{font-size:16px}.pilot-actions a{width:100%;text-align:center;justify-content:center}.dialog-actions{gap:5px}.dialog-actions button{font-size:12px;padding:5px 8px;min-height:36px}.dialog-head{align-items:flex-start}.mobile-tabs a{min-width:0;font-size:11px}}
